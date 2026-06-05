@@ -130,7 +130,7 @@ const currentUser = ref(null)
 
 const students = ref([])
 const stats = ref(null)
-const API_URL = 'https://grade-backend-u6pf.onrender.com'
+const API_URL = 'https://grade-backend-u6pf.onrender.com/api/grades'
 
 const form = ref({
   studentId: '',
